@@ -16,6 +16,8 @@ import Robot from '../pages/robottoni/Robot';
 import FormulaUno from '../pages/formulauno/FormulaUno';
 import AniceRex from '../pages/anicerex/anicerex';
 import Dinosauri from '../pages/dinosauri/Dinosauri';
+import Trex from '../pages/Trex';
+import Calzino from '../pages/calzino/Calzino';
 
 const Routes = () => {
   return useRoutes([routes]);
@@ -98,6 +100,14 @@ const routes: RouteObject = {
     {
       path: "/dinosauri",
       element: <Dinosauri />,
+    },
+     {
+      path: "/trex",
+      element: <Trex />,
+    },
+    {
+      path: "/calzino",
+      element: <Calzino />
     }
   ],
 };
